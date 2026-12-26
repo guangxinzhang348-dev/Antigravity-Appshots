@@ -1,0 +1,8 @@
+*.user
+*.log
+**/self-test-error.txt
+Captures/
+settings.txt
+.vs/
+obj/
+
